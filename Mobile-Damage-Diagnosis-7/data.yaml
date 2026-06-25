@@ -1,0 +1,14 @@
+names:
+- dead pixel
+- scratch
+- screen crack
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: mobile-damage-diagnosis
+  url: https://universe.roboflow.com/abhinavpoc/mobile-damage-diagnosis/dataset/7
+  version: 7
+  workspace: abhinavpoc
+test: ../test/images
+train: ../train/images
+val: ../valid/images
